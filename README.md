@@ -1,15 +1,15 @@
-# 👋 Hi, I'm Denny Carmo
+# Hi, I'm Denny Carmo 👋
 
-Senior Full Stack Developer focused on building scalable, maintainable web and mobile applications.
+Senior Software Engineer and Lead Developer with strong experience in building scalable web and mobile platforms used by thousands of users.
 
 ---
 
-## 🚀 About Me
+## 🧠 About Me
 
-- 💼 Lead Developer at **Proesc Agenda**
-- 🧠 Strong background in **JavaScript, TypeScript, PHP, Laravel, React, React Native**
-- 📱 Building educational and productivity platforms
-- 🧩 Interested in system design, DX, and clean architecture
+- 💼 Lead Developer at **Proesc**
+- 📱 Responsible for backend and mobile architecture of **Proesc Agenda** (10,000+ users)
+- 🚀 Experienced in full-cycle development: architecture, CI/CD, performance, and delivery
+- 🧩 Interested in clean architecture, system scalability, and developer experience
 
 ---
 
@@ -17,47 +17,76 @@ Senior Full Stack Developer focused on building scalable, maintainable web and m
 
 **Frontend**
 - React, Next.js, React Native
-- Redux, Zustand, Tailwind CSS
+- TypeScript, Tailwind CSS
 
 **Backend**
-- Node.js, Laravel (PHP 5.6 → 10)
-- REST APIs, GraphQL
+- Node.js, Laravel
+- Java, Spring Boot
+- REST APIs, Serverless architectures
 
-**Database**
-- PostgreSQL, MySQL, SQLite
+**Mobile**
+- React Native
+- Android (Java, Kotlin)
+- Native bridges (Objective-C, Java)
 
-**DevOps & Tools**
-- Docker, GitHub Actions
-- Linux, Nginx
-- Jest, PHPUnit
+**Cloud & DevOps**
+- AWS (Lambda, DynamoDB, Cognito)
+- Docker
+- GitHub Actions, AWS CodeBuild, Bitrise
+
+**Databases**
+- PostgreSQL, MySQL, SQLite, DynamoDB
 
 ---
 
-## 📌 Highlighted Projects
+## 📌 Professional Experience Highlights
 
 ### 🔹 Proesc Agenda
-> School communication and engagement platform  
-**Tech:** Laravel, React Native, PostgreSQL  
-**Role:** Lead Developer
+School communication and engagement platform
 
-### 🔹 Quiz-Math
-> Educational math quiz with Libras avatar  
-**Tech:** Next.js, vLibras API
+- Lead developer responsible for backend and mobile architecture
+- Designed a multi-platform notification system with queueing and scheduling
+- Increased delivery reliability by **80%**
+- Reduced operational costs by **40%**
+- Platform used by **10,000+ educators and students**
 
-### 🔹 CorreApp
-> Event & running engagement platform  
-**Tech:** React Native, Node.js
+**Tech:** Laravel, React Native, PostgreSQL, AWS
+
+---
+
+### 🔹 Calculinha
+Gamified math learning platform (Solo project)
+
+- Designed and developed the entire platform from scratch
+- Full-stack SPA using Laravel, React, Inertia.js, TypeScript
+- Docker-based deployment
+- Real-time scoring and progress tracking
+
+**Tech:** Laravel, React, TypeScript, Tailwind, Docker
+
+---
+
+### 🔹 Programming Test Platform (WestPoint Software Solutions)
+
+- Led a team of 3 frontend developers
+- Built a large-scale testing platform with real-time code analysis
+- Unified two legacy backends into a Serverless AWS architecture
+- Reduced cloud costs by **50%**
+- Automated CI/CD pipelines, reducing manual releases by **80%**
+- Developed a low-level React Native Bluetooth bridge
+
+**Tech:** React, Next.js, AWS Lambda, DynamoDB, React Native
 
 ---
 
 ## 📈 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dennycarmo&show_icons=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dennycarmo&layout=compact)
 
 ---
 
 ## 📫 Contact
 
-- LinkedIn: https://linkedin.com/in/YOUR_LINK
-- Email: your@email.com
+- LinkedIn: https://www.linkedin.com/in/denny-rodrigues-carmo/
+- Email: denny.rodrigues.carmo@gmail.com
