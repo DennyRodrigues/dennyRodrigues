@@ -1,12 +1,12 @@
 # Hi, I'm Denny Carmo 👋
 
-Senior Software Engineer and Lead Developer with strong experience in building scalable web and mobile platforms used by thousands of users.
+Software Engineer and Developer with strong experience in building scalable web and mobile platforms used by thousands of users.
 
 ---
 
 ## 🧠 About Me
 
-- 💼 Lead Developer at **Proesc**
+- 💼 Currently working as a Software Enginner on **Proesc**
 - 📱 Responsible for backend and mobile architecture of **Proesc Agenda** (10,000+ users)
 - 🚀 Experienced in full-cycle development: architecture, CI/CD, performance, and delivery
 - 🧩 Interested in clean architecture, system scalability, and developer experience
@@ -20,14 +20,13 @@ Senior Software Engineer and Lead Developer with strong experience in building s
 - TypeScript, Tailwind CSS
 
 **Backend**
-- Node.js, Laravel
+- Node.js, Express
+- PHP, Laravel
 - Java, Spring Boot
 - REST APIs, Serverless architectures
 
 **Mobile**
 - React Native
-- Android (Java, Kotlin)
-- Native bridges (Objective-C, Java)
 
 **Cloud & DevOps**
 - AWS (Lambda, DynamoDB, Cognito)
@@ -44,7 +43,7 @@ Senior Software Engineer and Lead Developer with strong experience in building s
 ### 🔹 Proesc Agenda
 School communication and engagement platform
 
-- Lead developer responsible for backend and mobile architecture
+- Developer responsible for backend and mobile architecture
 - Designed a multi-platform notification system with queueing and scheduling
 - Increased delivery reliability by **80%**
 - Reduced operational costs by **40%**
@@ -67,8 +66,6 @@ Gamified math learning platform (Solo project)
 ---
 
 ### 🔹 Programming Test Platform (WestPoint Software Solutions)
-
-- Led a team of 3 frontend developers
 - Built a large-scale testing platform with real-time code analysis
 - Unified two legacy backends into a Serverless AWS architecture
 - Reduced cloud costs by **50%**
